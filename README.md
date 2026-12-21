@@ -14,10 +14,3 @@ regiscout based off of racers and outer space
   src="https://github.com/user-attachments/assets/d4f3e8e0-405b-4b37-bf82-cea4656f6e42"
   width="200"
 />
-
-<br br br>
-<br br br>
-<br br br>
-<br br br>
-<br br br>
-<p align="center">
