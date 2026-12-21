@@ -1,16 +1,15 @@
-## Hi there 👋
+<p align="center">
+ㅤthe ㅤㅤstarㅤㅤraceㅤㅤcrusades
+<p align="center">
+<br br br>
+ <img width="500" height="80" alt="image" src="https://github.com/user-attachments/assets/5a5f5482-16f1-4a96-98cf-89f94a56e925" />
 
-<!--
-**thestarracecrusades/thestarracecrusades** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br br br>
+<br br br>
+<br br br>
+<br br br>
+<p align="center">
+<img
+  src="https://github.com/user-attachments/assets/d4f3e8e0-405b-4b37-bf82-cea4656f6e42"
+  width="200"
+/>
