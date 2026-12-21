@@ -20,4 +20,4 @@ regiscout based off of racing and outer space!!
 <img width="220" alt="image" src="https://github.com/user-attachments/assets/8c5e2450-59ec-4a26-a050-005cb36f4370" /> <img width="208" alt="image" src="https://github.com/user-attachments/assets/188d3ca4-7511-4483-9e3a-20e65d81f4c6" />
 
 <p align="center">
-meet our mascots! oil spill and rudie
+meet our mascots! oil spill and rudy
